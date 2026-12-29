@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints
+*.zip
+*.gz
+.venv/
+env/
+data/*.npz
+data/*.fasta
+data/*.txt
+!data/.gitkeep
+web/node_modules/
+web/dist/
